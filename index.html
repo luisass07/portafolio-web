@@ -1,0 +1,379 @@
+<!-- =========================
+ARCHIVO: index.html
+========================= -->
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Portafolio | Maria Luisa Silva Santiago</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- ICONOS -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+
+    <header>
+
+        <nav class="navbar">
+
+            <h1 class="logo">Maria Luisa Silva Santiago</h1>
+
+            <ul class="menu">
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#sobreMi">Sobre mí</a></li>
+                <li><a href="#academico">Académico</a></li>
+                <li><a href="#habilidades">Habilidades</a></li>
+                <li><a href="#proyectos">Proyectos</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+
+        </nav>
+
+    </header>
+
+    <!-- HERO -->
+
+    <section id="inicio" class="hero">
+
+        <div class="hero-texto">
+
+            <h2>Hola, soy</h2>
+
+            <h1>Maria Luisa Silva Santiago</h1>
+
+            <p>
+                Estudiante de Ingeniería de Software apasionada por el desarrollo web,
+                las soluciones tecnológicas innovadoras y la accesibilidad digital.
+            </p>
+
+            <a href="#proyectos" class="btn">Ver Proyectos</a>
+
+        </div>
+
+        <div class="hero-img">
+
+            <img src="img/perfil.jpg" alt="Foto de perfil">
+
+        </div>
+
+    </section>
+
+    <!-- SOBRE MI -->
+
+    <section id="sobreMi" class="sobre-mi">
+
+        <h2>Sobre mí</h2>
+
+        <div class="contenedor-sobre">
+
+            <div class="card-sobre">
+
+                <i class="fa-solid fa-user-graduate"></i>
+
+                <h3>Perfil Profesional</h3>
+
+                <p>
+                    Soy estudiante de Ingeniería de Software en la Universidad Manuela Beltrán,
+                    con interés en el desarrollo web, diseño de sistemas y creación
+                    de soluciones tecnológicas innovadoras.
+                </p>
+
+            </div>
+
+            <div class="card-sobre">
+
+                <i class="fa-solid fa-bullseye"></i>
+
+                <h3>Objetivos Profesionales</h3>
+
+                <p>
+                    Mi objetivo profesional es desarrollarme como ingeniera de software
+                    especializada en desarrollo full stack y soluciones accesibles.
+                </p>
+
+            </div>
+
+            <div class="card-sobre">
+
+                <i class="fa-solid fa-lightbulb"></i>
+
+                <h3>Intereses</h3>
+
+                <p>
+                    Desarrollo frontend, experiencia de usuario, accesibilidad digital,
+                    diseño responsive y aplicaciones inteligentes.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- AUDIO -->
+
+    <section class="audio-section">
+
+        <h2>Presentación Personal</h2>
+
+        <p>
+            Reproduce el audio para conocer más sobre mi perfil y proyectos.
+        </p>
+
+        <audio id="audio">
+            <source src="audio/presentacion.mp3" type="audio/mp3">
+        </audio>
+
+        <div class="audio-buttons">
+
+            <button onclick="reproducirAudio()">
+                <i class="fa-solid fa-play"></i> Reproducir
+            </button>
+
+            <button onclick="pausarAudio()">
+                <i class="fa-solid fa-pause"></i> Pausar
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- ACADEMICO -->
+
+    <section id="academico" class="academico">
+
+        <h2>Formación Académica</h2>
+
+        <div class="cards-academico">
+
+            <div class="card">
+
+                <i class="fa-solid fa-building-columns"></i>
+
+                <h3>Universidad</h3>
+
+                <p>
+                    Ingeniería de Software <br>
+                    Universidad Manuela Beltrán
+                </p>
+
+            </div>
+
+            <div class="card">
+
+                <i class="fa-solid fa-code"></i>
+
+                <h3>Cursos y Formación</h3>
+
+                <p>
+                    HTML5 <br>
+                    CSS3 <br>
+                    JavaScript <br>
+                    Bases de Datos <br>
+                    Programación Orientada a Objetos
+                </p>
+
+            </div>
+
+            <div class="card">
+
+                <i class="fa-solid fa-laptop-code"></i>
+
+                <h3>Competencias Técnicas</h3>
+
+                <p>
+                    Desarrollo Web <br>
+                    Diseño Responsive <br>
+                    Git y GitHub <br>
+                    Frontend
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- HABILIDADES -->
+
+    <section id="habilidades" class="habilidades">
+
+        <h2>Lenguajes y Tecnologías</h2>
+
+        <div class="skill">
+
+            <p>HTML</p>
+
+            <div class="barra">
+                <div class="progreso html">90%</div>
+            </div>
+
+        </div>
+
+        <div class="skill">
+
+            <p>CSS</p>
+
+            <div class="barra">
+                <div class="progreso css">85%</div>
+            </div>
+
+        </div>
+
+        <div class="skill">
+
+            <p>JavaScript</p>
+
+            <div class="barra">
+                <div class="progreso js">75%</div>
+            </div>
+
+        </div>
+
+        <div class="skill">
+
+            <p>Java</p>
+
+            <div class="barra">
+                <div class="progreso java">80%</div>
+            </div>
+
+        </div>
+
+        <div class="skill">
+
+            <p>MySQL</p>
+
+            <div class="barra">
+                <div class="progreso mysql">70%</div>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- PROYECTOS -->
+
+    <section id="proyectos" class="proyectos">
+
+        <h2>Mis Proyectos</h2>
+
+        <div class="contenedor-proyectos">
+
+            <!-- ERP -->
+
+            <div class="proyecto">
+
+                <img src="img/proyecto1.jpg" alt="ERP">
+
+                <div class="contenido-proyecto">
+
+                    <h3>Sistema ERP Empresarial</h3>
+
+                    <p>
+                        Desarrollo de un sistema ERP orientado a la gestión empresarial,
+                        permitiendo administrar usuarios, inventarios y procesos internos.
+                    </p>
+
+                    <span>
+                        Java | MySQL | HTML | CSS | JavaScript
+                    </span>
+
+                </div>
+
+            </div>
+
+            <!-- BOLETAS -->
+
+            <div class="proyecto">
+
+                <img src="img/proyecto2.jpg" alt="Boletas">
+
+                <div class="contenido-proyecto">
+
+                    <h3>Sistema Web de Gestión de Boletas</h3>
+
+                    <p>
+                        Plataforma web enfocada en la consulta de boletas académicas,
+                        visualización de estudiantes y reportes.
+                    </p>
+
+                    <span>
+                        HTML5 | CSS3 | JavaScript | MySQL
+                    </span>
+
+                </div>
+
+            </div>
+
+            <!-- PROYECTO ACTUAL -->
+
+            <div class="proyecto">
+
+                <img src="img/proyecto3.jpg" alt="Discapacidad Visual">
+
+                <div class="contenido-proyecto">
+
+                    <h3>Aplicación de Accesibilidad para Personas con Discapacidad Visual</h3>
+
+                    <p>
+                        Proyecto actualmente en desarrollo utilizando geolocalización,
+                        reconocimiento por cámara y asistencia por voz.
+                    </p>
+
+                    <span>
+                        Android Studio | Java | Firebase
+                    </span>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- CONTACTO -->
+
+    <section id="contacto" class="contacto">
+
+        <h2>Contacto</h2>
+
+        <div class="contacto-contenido">
+
+            <p><i class="fa-solid fa-envelope"></i> mariasilva.ls@academia.edu.com</p>
+
+
+            <p><i class="fa-solid fa-location-dot"></i> Bogotá, Colombia</p>
+
+        </div>
+
+    </section>
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <p>
+            © 2026 - Portafolio Profesional | Maria Luisa Silva Santiago
+        </p>
+
+    </footer>
+
+    <!-- JS -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>
